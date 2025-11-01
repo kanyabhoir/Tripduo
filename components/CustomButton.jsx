@@ -1,7 +1,9 @@
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 import React from 'react'
+import { useNavigation } from '@react-navigation/native';
 
-const CustomButton = ({ btnTitle, navigation, targetScreen }) => {
+const CustomButton = ({ btnTitle, targetScreen }) => {
+      const navigation = useNavigation();
     return (
         <TouchableOpacity
             style={styles.Button}

@@ -5,14 +5,12 @@ import Icon from 'react-native-vector-icons/Ionicons';
 const Card = ({cardName,totalCount}) => {
   return (
      <View style={styles.card}>
-      {/* Left side */}
       <View>
         <Text style={styles.title}>{cardName}</Text>
         <Text style={styles.value}>{totalCount}</Text>
         <Text style={styles.subtext}>↑ 15% from last week</Text>
       </View>
 
-      {/* Right side */}
       <View style={styles.iconWrapper}>
         <Icon name="eye-outline" size={28} color="#2563EB" />
       </View>
@@ -41,7 +39,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 16,
-    color: '#6b7280', // gray
+    color: '#6b7280',
     marginBottom: 4,
   },
   value: {
@@ -51,11 +49,11 @@ const styles = StyleSheet.create({
   },
   subtext: {
     fontSize: 13,
-    color: '#059669', // green
+    color: '#059669', 
     marginTop: 2,
   },
   iconWrapper: {
-    backgroundColor: '#EFF6FF', // light blue circle
+    backgroundColor: '#EFF6FF', 
     padding: 12,
     borderRadius: 50,
   },

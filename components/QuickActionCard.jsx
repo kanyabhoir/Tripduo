@@ -4,10 +4,10 @@ import CustomButton from '../components/CustomButton'
 const QuickActionCard = ({ navigation }) => {
     return (
         <View style={styles.card}>
-            <Text style={styles.title}>Quick Action</Text>
+            <Text style={styles.title}> + Quick Action</Text>
 
-            <CustomButton navigation={navigation} btnTitle="Create Trip" targetScreen="Login" />
-            <Text>Q Search Deatinations</Text>
+            <CustomButton  btnTitle="+ Create Trip" targetScreen="CreateTripScreen" />
+            <Text >Q Search Deatinations</Text>
 
             <TouchableOpacity style={styles.registerButton} onPress={() => navigation.navigate('Login')}>
                 <Text style={styles.registerText}>Messages</Text>

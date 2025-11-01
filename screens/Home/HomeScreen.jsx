@@ -6,7 +6,9 @@ import Icon from 'react-native-vector-icons/Ionicons';
 import LinearGradient from 'react-native-linear-gradient';
 const { width } = Dimensions.get('window');
 import Card from '../../components/Card'
+import TravelCard from '../../components/TravelCard'
 import QuickActionCard from '../../components/QuickActionCard'
+import TripCard from '../../components/TripCard'
 const HomeScreen = () => {
   const userName = "Kannya";
 
@@ -28,6 +30,13 @@ const HomeScreen = () => {
          <Card cardName="Messages" totalCount="27"/>
          <QuickActionCard/>
       </View>
+      <Text style={styles.header2}>Potential Travel Matches</Text>
+
+      <TravelCard/>
+      <TravelCard/>
+      <Text style={styles.header2}>Your Trip</Text>
+
+      <TripCard/>
       </ScrollView>
     </SafeAreaView>
   )
@@ -68,7 +77,11 @@ const styles = StyleSheet.create({
   cardWrapper: {
     marginBottom: 20,
   },
-
+header2:{
+        fontSize: 28,
+        fontWeight: "600",
+        marginBottom: 12
+    },
 })
 
 

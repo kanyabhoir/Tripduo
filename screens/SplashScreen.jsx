@@ -4,9 +4,8 @@ import { View, Text, StyleSheet } from 'react-native';
 const SplashScreen = ({ navigation }) => {
   useEffect(() => {
     const timer = setTimeout(() => {
-      // navigation.replace('Login'); // replace so back button won’t go back to splash
-      navigation.replace('Onboarding'); // replace so back button won’t go back to splash
-    }, 2000); // 2 seconds
+      navigation.replace('Onboarding'); 
+    }, 2000); 
     return () => clearTimeout(timer);
   }, [navigation]);
 
@@ -20,7 +19,7 @@ const SplashScreen = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#4FC3F7',
+    backgroundColor: '#00CEC8',
     justifyContent: 'center',
     alignItems: 'center',
   },
